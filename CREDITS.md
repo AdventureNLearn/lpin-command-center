@@ -39,4 +39,4 @@ unavailable the globe says so and draws simulated routes.
 
 ## License
 
-Code: MIT. Third-party data and imagery: their own terms. Not for navigation.
+Eligible original code: [MITNC-1.0](LICENSE-MITNC). MITNC-1.0 applies solely to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights remain unaffected. God's Eye View and its attribution, imported Grok's Eye View material, vendored civic records, Kept harvests, permit catalog, evidence, geographic data, live feeds, imagery, radio streams, creative IP, contributor-owned material, upstream scaffolding, dependencies and third-party assets retain existing rights and permissions and are excluded from relicensing. Existing provenance, privacy, governance, simulation and navigation disclaimers remain unchanged. Frozen reference deployments are not authorized for modification. Not for navigation.
