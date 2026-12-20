@@ -53,5 +53,4 @@ See [CREDITS.md](./CREDITS.md). Original:
 
 ## License
 
-[MIT](./LICENSE) for this source. Third-party feeds and imagery stay under
-their own terms.
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0). MITNC-1.0 applies solely to eligible original application software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights remain unaffected. God's Eye View and its attribution, imported Grok's Eye View material, vendored civic records, Kept harvests, permit catalog, evidence, geographic data, live feeds, imagery, radio streams, creative IP, contributor-owned material, upstream scaffolding, dependencies and third-party assets retain existing rights and permissions and are excluded from relicensing. Existing provenance, privacy, governance, simulation and navigation disclaimers remain unchanged. Frozen reference deployments are not authorized for modification. See [historical MIT terms](LICENSE).
